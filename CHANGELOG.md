@@ -6,6 +6,8 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 
 ## [Unreleased]
 
+## [1.8.6] - 2026-11-29
+
 ### Added
 - **`fibo` chart annotation** - `get_chart_screenshot` draws MT5's native Fibonacci retracement (OBJ_FIBO) between two swing points, each level labelled with its percentage and price, instead of callers faking it with hlines. Needs the rebuilt `AgentScreenshot.ex5`: an older one now fails the capture (`SCREENSHOT_FAILED`) instead of silently leaving the fibo off.
 
